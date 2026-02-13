@@ -1,0 +1,341 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: Noor;
+    src: url(../fonts/Roboto/static/Roboto_SemiCondensed-BoldItalic.ttf);
+}
+body {
+    margin: 0;
+    font-family:Noor;
+    padding-top: 103.7px;
+     overflow-x: hidden; 
+ }
+.container{
+    /* width: 80%;
+    margin: 0 auto; */
+
+    width: 90%;     
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+/* header */
+header {
+   background-color:rgb(254, 254, 254);
+    box-shadow: 0 0 5px rgb(95, 177, 48);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+ .container .logo a img {
+    width: 200px;
+    height:100px;
+    object-fit: cover;
+}
+ header .menu ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+ header .menu ul li {
+    display: inline;
+    margin: 0 30px;
+}
+ header .menu ul li a{
+    text-decoration: none;
+    color:rgb(0, 54, 112);
+    font-size: 20px;
+    font-weight: normal;
+}
+ header .menu ul li a.active{
+   color: rgb(96, 177, 48);
+}
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+/* main */
+main .content{
+margin-left: 50px;
+display: inline-block;
+}
+.hero .content{
+    margin-top: 40px;
+    padding: 20px 0;
+}
+main .tagline{
+    width: 550px;
+    margin: 20px 20px;   
+    padding-bottom: 20px;
+    text-transform: uppercase;
+     text-align:left;
+     border-bottom:4px solid rgba(69, 165, 40, 0.792);
+     line-height: .92;
+    font-size:30px;
+    font-weight: 800;
+    color: rgb(9, 57, 112);
+}
+main .content .pop{
+    width: 100%;
+    word-wrap: break-word;
+    padding: 0 10px;
+    font-size: 18px;
+    margin-top: 10px;
+    color: rgb(4, 54, 112);
+    line-height: 1.5;
+   text-transform: capitalize;
+   
+}
+.my-product{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 100px 0;
+    text-align: center;
+    width: 100%;
+}
+.my-product h2{
+    color: rgb(9, 57, 112);
+    font-size: 20px;
+    margin-top: 15px;
+}
+.my-product .image1{
+    max-width: 300px;
+    aspect-ratio: 1/1;
+}
+.my-product .image2{
+    max-width: 300px;
+    aspect-ratio: 1/1;
+}
+.my-product img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+}
+.my-product .image3{
+    max-width: 300px;
+    aspect-ratio: 1/1;
+}
+ .dashboard{
+    display:grid;
+   max-width:100%;
+    margin: 50px auto;
+   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    margin-bottom: 20px;
+    /* position: relative; */
+     grid-template-areas:  
+    "n1 n2"
+    "n3 n4";
+    gap: 15px;
+}
+ .card{
+     width: 100%;
+     min-height:200px;
+    border-radius: 20px;
+    padding: 50px;
+     text-align: center;
+     align-items: center;
+     justify-content: center;
+    background-color:rgb(251, 250, 242);
+ }
+    .card:nth-child(1){grid-area: n1;}
+    .card:nth-child(2){grid-area: n2;}
+    .card:nth-child(3){grid-area: n3;}
+    .card:nth-child(4){grid-area: n4;}
+
+  .dashboard .card h3{
+    text-align: center;
+    font-size: 40px;
+    color: rgb(2, 48, 127);
+    gap: 10px;
+    margin-bottom:10px;
+  }
+.dashboard .card p{
+     text-align: center;
+    font-size: 40px; 
+    color:rgb(74, 174, 41);
+  }
+ .card h3 i{
+        font-size: 50px;
+        }
+.out{
+    color:#FFD43B ;
+}
+.sont{
+    color: red;
+}
+.gree{
+    color: #119413;
+}
+/* Page2: inventory.html */
+.inventory table{
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+   
+}
+.inventory table thead tr th{
+    color:rgb(0, 47, 129);
+    background-color: whitesmoke;
+    font-size: 30px;
+     border: 4px solid  rgb(0, 51, 130);
+    padding: 10px 0;
+}
+ .inventory table tbody tr td{
+    text-align: left;
+    border: 4px solid rgb(0, 51, 130);
+    color: hsla(218, 100%, 25%, 0.860);
+    font-size: 18px;
+     padding: 10px;
+     
+} 
+.inventory table tbody tr.in-stock{
+    background-color: rgba(0, 128, 0, 0.762);
+}
+.inventory table tbody tr.out-of{
+    background-color: rgba(255, 0, 0, 0.882);
+} 
+/* /* Page3:expiry.html */
+.expiry{
+    background-color: red;
+}
+.expiry h1{
+    text-align: center;
+    margin: 30px 0;
+    font-size: 50px;
+    display: block;
+    width: 100%;
+    height: 100%;
+    word-spacing: 20px;
+    color: rgb(0, 47, 129);
+    text-shadow: 0 2px 50px rgb(0, 47, 129);
+}
+table{
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+}
+table thead tr th{
+    color:rgb(0, 47, 129);
+    font-size: 30px;
+     border: 4px solid  rgb(0, 47, 129);
+    padding: 10px 0;
+}
+table tbody tr td{
+text-align: center;
+    border: 4px solid rgb(0, 47, 129);
+    font-size: 20px;
+     padding: 10px;
+     color: wheat;
+}
+.EX{
+    text-decoration: line-through;
+}
+
+ /* Laptop */
+@media (min-width: 1201px) {
+    header .menu ul li a {
+        font-size: 16px;
+    }
+    .hero .tagline {
+        font-size: 24px;
+        max-width: 100%;
+    }
+}
+
+/* Tablet / iPad */
+@media (max-width:1200px){
+    header nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    header .menu ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        background-color: #fff;
+        padding: 10px 0;
+    }
+    header .menu ul li a {
+        font-size: 16px;
+    }
+
+    body {
+        padding-top: 200px;
+
+    .my-product div {
+        width: 200px;
+    }
+
+    .card h3 {
+        font-size: 20px;
+    }
+
+    .card p {
+        font-size: 28px;
+    }
+    dashboard {
+        grid-template-columns: 1fr 1fr;
+    }
+     .hero .pop {
+        padding-left: 15px;
+        padding-right: 15px;
+        font-size: 15px;
+    }
+}
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+    header nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    body {
+        padding-top: 240px;
+    }
+
+    .hero .tagline {
+        font-size: 18px;
+        border-bottom:4px solid rgba(69, 165, 40, 0.792);
+     line-height: 0;
+      text-align:left;
+    }
+
+    .hero .pop {
+        font-size: 4px;
+         /* min-height:500px; */
+         max-height: 900px;
+         overflow:visible;
+         
+    }
+
+    .my-product div {
+        width: 150px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .card h3 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 24px;
+    }
+}
